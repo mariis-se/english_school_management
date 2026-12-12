@@ -1,0 +1,167 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.15.0, pytest-9.2.0, pluggy-1.7.0 -- C:\File_Mariia\╨Ы╨н╨в╨Ш\5 ╤Б╨╡╨╝\kotlin\course_project\library_management\.venv-1\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\File_Mariia\╨Ы╨н╨в╨Ш\5 ╤Б╨╡╨╝\kotlin\course_project\library_management
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.16.0, cov-7.1.0
+collecting ... collected 97 items
+
+tests/integration/test_api.py::test_home PASSED                          [  1%]
+tests/integration/test_api.py::test_get_students PASSED                  [  2%]
+tests/integration/test_api.py::test_get_student PASSED                   [  3%]
+tests/integration/test_api.py::test_get_missing_student PASSED           [  4%]
+tests/integration/test_api.py::test_create_student_api PASSED            [  5%]
+tests/integration/test_api.py::test_update_student_api PASSED            [  6%]
+tests/integration/test_api.py::test_delete_student_api PASSED            [  7%]
+tests/integration/test_api.py::test_invalid_student_api PASSED           [  8%]
+tests/integration/test_api.py::test_get_teachers PASSED                  [  9%]
+tests/integration/test_api.py::test_get_groups PASSED                    [ 10%]
+tests/integration/test_api.py::test_get_subscriptions PASSED             [ 11%]
+tests/integration/test_api.py::test_use_lesson_api PASSED                [ 12%]
+tests/integration/test_api.py::test_get_lessons PASSED                   [ 13%]
+tests/integration/test_auth_api.py::test_register PASSED                 [ 14%]
+tests/integration/test_auth_api.py::test_duplicate_registration PASSED   [ 15%]
+tests/integration/test_auth_api.py::test_register_cannot_become_admin PASSED [ 16%]
+tests/integration/test_auth_api.py::test_admin_login PASSED              [ 17%]
+tests/integration/test_auth_api.py::test_wrong_password PASSED           [ 18%]
+tests/integration/test_auth_api.py::test_unknown_user PASSED             [ 19%]
+tests/integration/test_auth_api.py::test_unauthorized_access[/api/students] PASSED [ 20%]
+tests/integration/test_auth_api.py::test_unauthorized_access[/api/teachers] PASSED [ 21%]
+tests/integration/test_auth_api.py::test_unauthorized_access[/api/groups] PASSED [ 22%]
+tests/integration/test_auth_api.py::test_unauthorized_access[/api/subscriptions] PASSED [ 23%]
+tests/integration/test_auth_api.py::test_unauthorized_access[/api/lessons] PASSED [ 24%]
+tests/integration/test_auth_api.py::test_unauthorized_access[/api/profile] PASSED [ 25%]
+tests/integration/test_auth_api.py::test_unauthorized_access[/api/auth/me] PASSED [ 26%]
+tests/integration/test_auth_api.py::test_invalid_token_api PASSED        [ 27%]
+tests/integration/test_auth_api.py::test_admin_profile PASSED            [ 28%]
+tests/integration/test_auth_api.py::test_admin_allowed PASSED            [ 29%]
+tests/integration/test_auth_api.py::test_student_forbidden[/api/students] PASSED [ 30%]
+tests/integration/test_auth_api.py::test_student_forbidden[/api/teachers] PASSED [ 31%]
+tests/integration/test_auth_api.py::test_student_forbidden[/api/groups] PASSED [ 32%]
+tests/integration/test_auth_api.py::test_student_forbidden[/api/subscriptions] PASSED [ 34%]
+tests/integration/test_auth_api.py::test_student_forbidden[/api/lessons] PASSED [ 35%]
+tests/integration/test_auth_api.py::test_student_forbidden[/api/auth/admin-check] PASSED [ 36%]
+tests/integration/test_auth_api.py::test_student_profile PASSED          [ 37%]
+tests/integration/test_auth_api.py::test_student_group PASSED            [ 38%]
+tests/integration/test_auth_api.py::test_student_subscriptions PASSED    [ 39%]
+tests/integration/test_auth_api.py::test_student_lessons PASSED          [ 40%]
+tests/integration/test_auth_api.py::test_student_cannot_use_lesson PASSED [ 41%]
+tests/integration/test_auth_api.py::test_logout PASSED                   [ 42%]
+tests/integration/test_auth_api.py::test_logout_without_token PASSED     [ 43%]
+tests/integration/test_database.py::test_database_connection PASSED      [ 44%]
+tests/integration/test_database.py::test_database_name PASSED            [ 45%]
+tests/integration/test_database.py::test_database_tables PASSED          [ 46%]
+tests/integration/test_repositories.py::test_create_student PASSED       [ 47%]
+tests/integration/test_repositories.py::test_find_student_by_id PASSED   [ 48%]
+tests/integration/test_repositories.py::test_find_student_by_email PASSED [ 49%]
+tests/integration/test_repositories.py::test_student_not_found PASSED    [ 50%]
+tests/integration/test_repositories.py::test_update_student PASSED       [ 51%]
+tests/integration/test_repositories.py::test_delete_student PASSED       [ 52%]
+tests/integration/test_repositories.py::test_find_teacher PASSED         [ 53%]
+tests/integration/test_repositories.py::test_find_teacher_groups PASSED  [ 54%]
+tests/integration/test_repositories.py::test_find_students_by_group PASSED [ 55%]
+tests/integration/test_repositories.py::test_find_student_subscriptions PASSED [ 56%]
+tests/integration/test_services.py::test_save_student PASSED             [ 57%]
+tests/integration/test_services.py::test_duplicate_student_email PASSED  [ 58%]
+tests/integration/test_services.py::test_nonexistent_group PASSED        [ 59%]
+tests/integration/test_services.py::test_wrong_english_level PASSED      [ 60%]
+tests/integration/test_services.py::test_group_capacity PASSED           [ 61%]
+tests/integration/test_services.py::test_use_lesson PASSED               [ 62%]
+tests/integration/test_services.py::test_complete_subscription PASSED    [ 63%]
+tests/integration/test_services.py::test_use_expired_subscription PASSED [ 64%]
+tests/integration/test_services.py::test_negative_subscription_price PASSED [ 65%]
+tests/integration/test_services.py::test_update_expired_subscriptions PASSED [ 67%]
+tests/unit/test_dto.py::test_valid_student PASSED                        [ 68%]
+tests/unit/test_dto.py::test_invalid_student_email PASSED                [ 69%]
+tests/unit/test_dto.py::test_invalid_english_level PASSED                [ 70%]
+tests/unit/test_dto.py::test_invalid_student_group PASSED                [ 71%]
+tests/unit/test_dto.py::test_invalid_teacher_experience PASSED           [ 72%]
+tests/unit/test_dto.py::test_invalid_group_size PASSED                   [ 73%]
+tests/unit/test_dto.py::test_invalid_individual_group PASSED             [ 74%]
+tests/unit/test_dto.py::test_valid_subscription PASSED                   [ 75%]
+tests/unit/test_dto.py::test_negative_subscription_price PASSED          [ 76%]
+tests/unit/test_dto.py::test_invalid_subscription_lessons PASSED         [ 77%]
+tests/unit/test_dto.py::test_invalid_subscription_dates PASSED           [ 78%]
+tests/unit/test_dto.py::test_invalid_lesson_duration PASSED              [ 79%]
+tests/unit/test_dto.py::test_short_registration_password PASSED          [ 80%]
+tests/unit/test_dto.py::test_valid_registration PASSED                   [ 81%]
+tests/unit/test_security.py::test_hash_password PASSED                   [ 82%]
+tests/unit/test_security.py::test_correct_password PASSED                [ 83%]
+tests/unit/test_security.py::test_incorrect_password PASSED              [ 84%]
+tests/unit/test_security.py::test_password_hashes_are_different PASSED   [ 85%]
+tests/unit/test_security.py::test_disabled_account PASSED                [ 86%]
+tests/unit/test_security.py::test_create_access_token PASSED             [ 87%]
+tests/unit/test_security.py::test_decode_access_token PASSED             [ 88%]
+tests/unit/test_security.py::test_invalid_token PASSED                   [ 89%]
+tests/unit/test_security.py::test_unique_tokens PASSED                   [ 90%]
+tests/unit/test_security.py::test_token_expiration PASSED                [ 91%]
+tests/unit/test_security.py::test_expired_token PASSED                   [ 92%]
+tests/unit/test_security.py::test_wrong_token_signature PASSED           [ 93%]
+tests/unit/test_security.py::test_token_without_user_id PASSED           [ 94%]
+tests/unit/test_services_unit.py::test_find_all_students PASSED          [ 95%]
+tests/unit/test_services_unit.py::test_admin_excluded_from_students PASSED [ 96%]
+tests/unit/test_services_unit.py::test_find_student_by_id PASSED         [ 97%]
+tests/unit/test_services_unit.py::test_student_not_found PASSED          [ 98%]
+tests/unit/test_services_unit.py::test_duplicate_email PASSED            [100%]
+
+============================== warnings summary ===============================
+.venv-1\Lib\site-packages\fastapi\testclient.py:1
+  C:\File_Mariia\╨Ы╨н╨в╨Ш\5 ╤Б╨╡╨╝\kotlin\course_project\library_management\.venv-1\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.15.0-final-0 _______________
+
+Name                                            Stmts   Miss  Cover   Missing
+-----------------------------------------------------------------------------
+app\config\base.py                                  3      0   100%
+app\config\database.py                             13      4    69%   31-36
+app\controller\auth_controller.py                  42      5    88%   50-52, 127-129
+app\controller\group_controller.py                 70     44    37%   30-31, 39-40, 48-49, 57-63, 71-83, 92-109, 117-131
+app\controller\lesson_controller.py                73     44    40%   39-40, 49-50, 59-60, 69-70, 79-86, 95-110, 120-138, 147-158
+app\controller\profile_controller.py               27      2    93%   46, 79
+app\controller\student_controller.py               74     26    65%   39-41, 51-61, 71-73, 117-125, 144, 155-163, 181, 191-199
+app\controller\subscription_controller.py          93     60    35%   39-40, 52-53, 61-65, 80-87, 100-120, 133-187, 202, 207-208, 220-234
+app\controller\teacher_controller.py               66     42    36%   33-34, 42-43, 51-57, 65-77, 86-103, 111-125
+app\dto\__init__.py                                 6      0   100%
+app\dto\auth_dto.py                                 9      0   100%
+app\dto\group_dto.py                               19      0   100%
+app\dto\lesson_dto.py                              12      0   100%
+app\dto\student_dto.py                             14      0   100%
+app\dto\subscription_dto.py                        20      0   100%
+app\dto\teacher_dto.py                             13      0   100%
+app\entity\__init__.py                              6      0   100%
+app\entity\group.py                                15      0   100%
+app\entity\lesson.py                               18      0   100%
+app\entity\revoked_token.py                         6      0   100%
+app\entity\student.py                              18      0   100%
+app\entity\subscription.py                         24      0   100%
+app\entity\teacher.py                              13      0   100%
+app\init.py                                         0      0   100%
+app\main.py                                        20      0   100%
+app\repository\__init__.py                          6      0   100%
+app\repository\base_repository.py                  21      0   100%
+app\repository\group_repository.py                 23      9    61%   20-23, 26-29, 32-35, 38-49
+app\repository\lesson_repository.py                22      8    64%   25-29, 32-41, 44-58
+app\repository\revoked_token_repository.py         12      0   100%
+app\repository\student_repository.py               19      4    79%   20-26, 35-38
+app\repository\subscription_repository.py          21      5    76%   22-25, 28-37
+app\repository\teacher_repository.py               16      4    75%   20-26, 29-32
+app\security\__init__.py                            0      0   100%
+app\security\dependencies.py                       35      5    86%   43-44, 63, 66, 69
+app\security\security.py                           32      1    97%   22
+app\service\__init__.py                             2      0   100%
+app\service\impl\__init__.py                        2      0   100%
+app\service\impl\auth_service_impl.py              54      5    91%   101, 108, 124-128
+app\service\impl\group_service_impl.py             57     39    32%   26, 29, 32, 35, 38-83, 86-110
+app\service\impl\lesson_service_impl.py            42     24    43%   24, 27, 30, 33, 36, 39-61, 64-70
+app\service\impl\student_service_impl.py           59     11    81%   31-36, 39, 46, 103, 106, 113-115
+app\service\impl\subscription_service_impl.py      85     29    66%   29, 34, 43, 48-62, 69-82, 95, 103, 106, 109, 139-141
+app\service\impl\teacher_service_impl.py           38     23    39%   17, 20, 23, 26-45, 48-63
+app\service\student_service.py                     21      6    71%   9, 13, 17, 21, 25, 29
+app\service\subscription_service.py                24      7    71%   9, 13, 17, 21, 25, 29, 33
+-----------------------------------------------------------------------------
+TOTAL                                            1265    407    68%
+======================== 97 passed, 1 warning in 9.18s ========================
