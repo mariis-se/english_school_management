@@ -20,21 +20,6 @@
                 {
                   "name": "Search Students",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -161,21 +146,6 @@
                 {
                   "name": "Get Student By Email",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -305,21 +275,6 @@
                     {
                       "name": "Get Students By Group",
                       "request": {
-                        "auth": {
-                          "type": "oauth2",
-                          "oauth2": [
-                            {
-                              "key": "accessTokenUrl",
-                              "value": "/api/auth/login",
-                              "type": "string"
-                            },
-                            {
-                              "key": "grant_type",
-                              "value": "password_credentials",
-                              "type": "string"
-                            }
-                          ]
-                        },
                         "method": "GET",
                         "header": [
                           {
@@ -451,21 +406,6 @@
                 {
                   "name": "Get Student",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -587,21 +527,6 @@
                 {
                   "name": "Update Student",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "PUT",
                     "header": [
                       {
@@ -765,21 +690,6 @@
                 {
                   "name": "Delete Student",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "DELETE",
                     "header": [
                       {
@@ -956,21 +866,6 @@
             {
               "name": "Create Student",
               "request": {
-                "auth": {
-                  "type": "oauth2",
-                  "oauth2": [
-                    {
-                      "key": "accessTokenUrl",
-                      "value": "/api/auth/login",
-                      "type": "string"
-                    },
-                    {
-                      "key": "grant_type",
-                      "value": "password_credentials",
-                      "type": "string"
-                    }
-                  ]
-                },
                 "method": "POST",
                 "header": [
                   {
@@ -1121,21 +1016,6 @@
                 {
                   "name": "Search Teachers",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -1262,21 +1142,6 @@
                 {
                   "name": "Get Teachers By Experience",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -1403,21 +1268,6 @@
                 {
                   "name": "Get Teacher",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -1539,21 +1389,6 @@
                 {
                   "name": "Update Teacher",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "PUT",
                     "header": [
                       {
@@ -1717,21 +1552,6 @@
                 {
                   "name": "Delete Teacher",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "DELETE",
                     "header": [
                       {
@@ -1846,21 +1666,6 @@
             {
               "name": "Get All Teachers",
               "request": {
-                "auth": {
-                  "type": "oauth2",
-                  "oauth2": [
-                    {
-                      "key": "accessTokenUrl",
-                      "value": "/api/auth/login",
-                      "type": "string"
-                    },
-                    {
-                      "key": "grant_type",
-                      "value": "password_credentials",
-                      "type": "string"
-                    }
-                  ]
-                },
                 "method": "GET",
                 "header": [
                   {
@@ -1923,21 +1728,6 @@
             {
               "name": "Create Teacher",
               "request": {
-                "auth": {
-                  "type": "oauth2",
-                  "oauth2": [
-                    {
-                      "key": "accessTokenUrl",
-                      "value": "/api/auth/login",
-                      "type": "string"
-                    },
-                    {
-                      "key": "grant_type",
-                      "value": "password_credentials",
-                      "type": "string"
-                    }
-                  ]
-                },
                 "method": "POST",
                 "header": [
                   {
@@ -2088,21 +1878,6 @@
                 {
                   "name": "Get Available Groups",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -2172,21 +1947,6 @@
                 {
                   "name": "Get Groups By Level",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -2316,21 +2076,6 @@
                     {
                       "name": "Get Groups By Teacher",
                       "request": {
-                        "auth": {
-                          "type": "oauth2",
-                          "oauth2": [
-                            {
-                              "key": "accessTokenUrl",
-                              "value": "/api/auth/login",
-                              "type": "string"
-                            },
-                            {
-                              "key": "grant_type",
-                              "value": "password_credentials",
-                              "type": "string"
-                            }
-                          ]
-                        },
                         "method": "GET",
                         "header": [
                           {
@@ -2462,21 +2207,6 @@
                 {
                   "name": "Get Group",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -2598,21 +2328,6 @@
                 {
                   "name": "Update Group",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "PUT",
                     "header": [
                       {
@@ -2776,21 +2491,6 @@
                 {
                   "name": "Delete Group",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "DELETE",
                     "header": [
                       {
@@ -2905,21 +2605,6 @@
             {
               "name": "Get All Groups",
               "request": {
-                "auth": {
-                  "type": "oauth2",
-                  "oauth2": [
-                    {
-                      "key": "accessTokenUrl",
-                      "value": "/api/auth/login",
-                      "type": "string"
-                    },
-                    {
-                      "key": "grant_type",
-                      "value": "password_credentials",
-                      "type": "string"
-                    }
-                  ]
-                },
                 "method": "GET",
                 "header": [
                   {
@@ -2982,21 +2667,6 @@
             {
               "name": "Create Group",
               "request": {
-                "auth": {
-                  "type": "oauth2",
-                  "oauth2": [
-                    {
-                      "key": "accessTokenUrl",
-                      "value": "/api/auth/login",
-                      "type": "string"
-                    },
-                    {
-                      "key": "grant_type",
-                      "value": "password_credentials",
-                      "type": "string"
-                    }
-                  ]
-                },
                 "method": "POST",
                 "header": [
                   {
@@ -3147,21 +2817,6 @@
                 {
                   "name": "Get Active Subscriptions",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -3234,21 +2889,6 @@
                     {
                       "name": "Get Student Subscriptions",
                       "request": {
-                        "auth": {
-                          "type": "oauth2",
-                          "oauth2": [
-                            {
-                              "key": "accessTokenUrl",
-                              "value": "/api/auth/login",
-                              "type": "string"
-                            },
-                            {
-                              "key": "grant_type",
-                              "value": "password_credentials",
-                              "type": "string"
-                            }
-                          ]
-                        },
                         "method": "GET",
                         "header": [
                           {
@@ -3380,21 +3020,6 @@
                 {
                   "name": "Update Expired Subscriptions",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "POST",
                     "header": [
                       {
@@ -3467,21 +3092,6 @@
                     {
                       "name": "Use Lesson",
                       "request": {
-                        "auth": {
-                          "type": "oauth2",
-                          "oauth2": [
-                            {
-                              "key": "accessTokenUrl",
-                              "value": "/api/auth/login",
-                              "type": "string"
-                            },
-                            {
-                              "key": "grant_type",
-                              "value": "password_credentials",
-                              "type": "string"
-                            }
-                          ]
-                        },
                         "method": "POST",
                         "header": [
                           {
@@ -3608,21 +3218,6 @@
                 {
                   "name": "Get Subscription",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -3744,21 +3339,6 @@
                 {
                   "name": "Update Subscription",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "PUT",
                     "header": [
                       {
@@ -3922,21 +3502,6 @@
                 {
                   "name": "Delete Subscription",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "DELETE",
                     "header": [
                       {
@@ -4051,21 +3616,6 @@
             {
               "name": "Get All Subscriptions",
               "request": {
-                "auth": {
-                  "type": "oauth2",
-                  "oauth2": [
-                    {
-                      "key": "accessTokenUrl",
-                      "value": "/api/auth/login",
-                      "type": "string"
-                    },
-                    {
-                      "key": "grant_type",
-                      "value": "password_credentials",
-                      "type": "string"
-                    }
-                  ]
-                },
                 "method": "GET",
                 "header": [
                   {
@@ -4128,21 +3678,6 @@
             {
               "name": "Create Subscription",
               "request": {
-                "auth": {
-                  "type": "oauth2",
-                  "oauth2": [
-                    {
-                      "key": "accessTokenUrl",
-                      "value": "/api/auth/login",
-                      "type": "string"
-                    },
-                    {
-                      "key": "grant_type",
-                      "value": "password_credentials",
-                      "type": "string"
-                    }
-                  ]
-                },
                 "method": "POST",
                 "header": [
                   {
@@ -4293,21 +3828,6 @@
                 {
                   "name": "Get Upcoming Lessons",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -4377,21 +3897,6 @@
                 {
                   "name": "Get Lessons By Date",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -4518,21 +4023,6 @@
                 {
                   "name": "Get Lessons By Status",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -4662,21 +4152,6 @@
                     {
                       "name": "Get Lessons By Group",
                       "request": {
-                        "auth": {
-                          "type": "oauth2",
-                          "oauth2": [
-                            {
-                              "key": "accessTokenUrl",
-                              "value": "/api/auth/login",
-                              "type": "string"
-                            },
-                            {
-                              "key": "grant_type",
-                              "value": "password_credentials",
-                              "type": "string"
-                            }
-                          ]
-                        },
                         "method": "GET",
                         "header": [
                           {
@@ -4808,21 +4283,6 @@
                 {
                   "name": "Get Lesson",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -4944,21 +4404,6 @@
                 {
                   "name": "Update Lesson",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "PUT",
                     "header": [
                       {
@@ -5122,21 +4567,6 @@
                 {
                   "name": "Delete Lesson",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "DELETE",
                     "header": [
                       {
@@ -5251,21 +4681,6 @@
             {
               "name": "Get All Lessons",
               "request": {
-                "auth": {
-                  "type": "oauth2",
-                  "oauth2": [
-                    {
-                      "key": "accessTokenUrl",
-                      "value": "/api/auth/login",
-                      "type": "string"
-                    },
-                    {
-                      "key": "grant_type",
-                      "value": "password_credentials",
-                      "type": "string"
-                    }
-                  ]
-                },
                 "method": "GET",
                 "header": [
                   {
@@ -5328,21 +4743,6 @@
             {
               "name": "Create Lesson",
               "request": {
-                "auth": {
-                  "type": "oauth2",
-                  "oauth2": [
-                    {
-                      "key": "accessTokenUrl",
-                      "value": "/api/auth/login",
-                      "type": "string"
-                    },
-                    {
-                      "key": "grant_type",
-                      "value": "password_credentials",
-                      "type": "string"
-                    }
-                  ]
-                },
                 "method": "POST",
                 "header": [
                   {
@@ -5524,6 +4924,9 @@
                         "auth",
                         "register"
                       ]
+                    },
+                    "auth": {
+                      "type": "noauth"
                     }
                   },
                   "response": [
@@ -5710,6 +5113,9 @@
                         "auth",
                         "login"
                       ]
+                    },
+                    "auth": {
+                      "type": "noauth"
                     }
                   },
                   "response": [
@@ -5949,21 +5355,6 @@
                 {
                   "name": "Admin Check",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -6125,21 +5516,6 @@
                 {
                   "name": "Get My Group",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -6209,21 +5585,6 @@
                 {
                   "name": "Get My Subscriptions",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -6293,21 +5654,6 @@
                 {
                   "name": "Get My Lessons",
                   "request": {
-                    "auth": {
-                      "type": "oauth2",
-                      "oauth2": [
-                        {
-                          "key": "accessTokenUrl",
-                          "value": "/api/auth/login",
-                          "type": "string"
-                        },
-                        {
-                          "key": "grant_type",
-                          "value": "password_credentials",
-                          "type": "string"
-                        }
-                      ]
-                    },
                     "method": "GET",
                     "header": [
                       {
@@ -6374,21 +5720,6 @@
             {
               "name": "Get Profile",
               "request": {
-                "auth": {
-                  "type": "oauth2",
-                  "oauth2": [
-                    {
-                      "key": "accessTokenUrl",
-                      "value": "/api/auth/login",
-                      "type": "string"
-                    },
-                    {
-                      "key": "grant_type",
-                      "value": "password_credentials",
-                      "type": "string"
-                    }
-                  ]
-                },
                 "method": "GET",
                 "header": [
                   {
@@ -6526,7 +5857,7 @@
   "variable": [
     {
       "key": "baseUrl",
-      "value": "/"
+      "value": "http://127.0.0.1:8000"
     },
     {
       "key": "access_token",
