@@ -162,6 +162,13 @@ python create_accounts.py
 python -m uvicorn app.main:app --reload --port 8000
 ```
 
+Веб-интерфейс приложения:
+
+http://127.0.0.1:8000/site
+
+Фронтенд реализован с использованием HTML, CSS и JavaScript.
+Взаимодействие с сервером осуществляется через REST API.
+
 Адрес приложения:
 
 http://127.0.0.1:8000

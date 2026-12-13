@@ -9,7 +9,9 @@ from app.controller.auth_controller import router as auth_router
 from app.controller.profile_controller import router as profile_router
 
 from app.security.dependencies import require_admin
-
+from pathlib import Path
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
 
 app = FastAPI(
     title="English School Management System",
@@ -57,3 +59,18 @@ def home():
     return {
         "message": "English School Management System is running"
     }
+
+# Подключение фронтенда
+
+FRONTEND_DIR = Path(__file__).resolve().parent / "frontend"
+
+app.mount(
+    "/frontend",
+    StaticFiles(directory=str(FRONTEND_DIR)),
+    name="frontend"
+)
+
+
+@app.get("/site", include_in_schema=False)
+def frontend_page():
+    return FileResponse(FRONTEND_DIR / "index.html")

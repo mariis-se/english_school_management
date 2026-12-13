@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>English School</title>
+
+    <link rel="stylesheet" href="/frontend/style.css">
+    <script src="/frontend/app.js" defer></script>
+</head>
+<body>
+
+    <!-- Страница авторизации -->
+    <section id="auth-screen" class="auth-screen">
+
+        <div class="auth-card">
+
+            <h1>English School</h1>
+            <p class="muted">Система управления языковой школой</p>
+
+            <div class="auth-tabs">
+                <button id="login-tab" class="active"
+                        onclick="showAuth('login')">
+                    Вход
+                </button>
+
+                <button id="register-tab"
+                        onclick="showAuth('register')">
+                    Регистрация
+                </button>
+            </div>
+
+            <form id="login-form">
+
+                <label>Email</label>
+                <input type="email" name="email"
+                       placeholder="example@example.com" required>
+
+                <label>Пароль</label>
+                <input type="password" name="password"
+                       placeholder="Введите пароль" required>
+
+                <button type="submit" class="primary full">
+                    Войти
+                </button>
+
+            </form>
+
+            <form id="register-form" class="hidden">
+
+                <label>Имя</label>
+                <input name="first_name" required>
+
+                <label>Фамилия</label>
+                <input name="last_name" required>
+
+                <label>Email</label>
+                <input type="email" name="email" required>
+
+                <label>Пароль</label>
+                <input type="password" name="password"
+                       minlength="8" required>
+
+                <button type="submit" class="primary full">
+                    Зарегистрироваться
+                </button>
+
+            </form>
+
+            <div id="auth-message" class="message"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Основное приложение -->
+    <div id="application" class="application hidden">
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div>
+                    <strong>English School</strong>
+                    <small>Management System</small>
+                </div>
+            </div>
+
+            <div class="menu-title">НАВИГАЦИЯ</div>
+
+            <nav id="navigation"></nav>
+
+            <div class="sidebar-bottom">
+                <a href="/docs" target="_blank">
+                    Документация API
+                </a>
+
+                <button class="logout-button"
+                        onclick="logout()">
+                    Выйти из системы
+                </button>
+            </div>
+
+        </aside>
+
+
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h2 id="page-title">Главная</h2>
+                    <p class="muted">
+                        Панель управления школой
+                    </p>
+                </div>
+
+                <div class="user-info">
+
+                    <div class="avatar" id="avatar">U</div>
+
+                    <div>
+                        <strong id="user-name"></strong>
+                        <small id="user-role"></small>
+                        <button class="secondary"
+                                onclick="logout()"
+                                style="margin-top: 8px;">
+                            Выйти
+                        </button>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <div id="notification" class="notification hidden"></div>
+
+            <section id="content"></section>
+
+        </main>
+
+    </div>
+
+
+    <!-- Окно добавления и редактирования -->
+    <dialog id="editor" class="modal">
+
+        <div class="modal-header">
+
+            <h2 id="editor-title">Добавление записи</h2>
+
+            <button type="button" class="close-button"
+                    onclick="closeEditor()">
+                ×
+            </button>
+
+        </div>
+
+        <form id="editor-form">
+
+            <div id="editor-fields"></div>
+
+            <div id="editor-error" class="message"></div>
+
+            <div class="modal-actions">
+
+                <button type="button" class="secondary"
+                        onclick="closeEditor()">
+                    Отмена
+                </button>
+
+                <button type="submit" class="primary">
+                    Сохранить
+                </button>
+
+            </div>
+
+        </form>
+
+    </dialog>
+
+</body>
+</html>
