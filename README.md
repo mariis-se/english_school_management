@@ -76,11 +76,6 @@ english_school_management/
 
 ### 1. Клонирование репозитория
 
-```bash
-git clone https://github.com/mariis-se/english_school_management.git
-cd english_school_management
-```
-
 ### 2. Создание виртуального окружения
 
 ```powershell
@@ -94,8 +89,6 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-Проект проверен с использованием Python 3.15.0.
-
 ### 4. Создание баз данных PostgreSQL
 
 ```sql
@@ -105,7 +98,7 @@ CREATE DATABASE english_school_test_db;
 
 ### 5. Настройка переменных окружения
 
-Создайте файл `.env` на основе `.env.example`.
+Создать файл `.env` на основе `.env.example`.
 
 ```env
 DB_HOST=localhost
@@ -123,13 +116,12 @@ ACCESS_TOKEN_EXPIRE_MINUTES=60
 TEST_DB_NAME=english_school_test_db
 ```
 
-Для генерации секретного ключа выполните:
+Для генерации секретного ключа:
 
 ```powershell
 python -c "import secrets; print(secrets.token_hex(32))"
 ```
 
-Полученное значение необходимо записать в SECRET_KEY.
 
 ### 6. Создание таблиц
 
@@ -166,20 +158,13 @@ python -m uvicorn app.main:app --reload --port 8000
 
 http://127.0.0.1:8000/site
 
-Фронтенд реализован с использованием HTML, CSS и JavaScript.
-Взаимодействие с сервером осуществляется через REST API.
+Фронтенд реализован с использованием HTML, CSS и JavaScript. Взаимодействие с сервером осуществляется через REST API.
 
-Адрес приложения:
+Адрес приложения: http://127.0.0.1:8000
 
-http://127.0.0.1:8000
+Документация Swagger: http://127.0.0.1:8000/docs
 
-Документация Swagger:
-
-http://127.0.0.1:8000/docs
-
-Документация OpenAPI:
-
-http://127.0.0.1:8000/openapi.json
+Документация OpenAPI: http://127.0.0.1:8000/openapi.json
 
 ## REST API
 
@@ -202,9 +187,7 @@ http://127.0.0.1:8000/openapi.json
 
 Пароли хранятся в хешированном виде с использованием Argon2id.
 
-Для доступа к защищённым эндпоинтам используется JWT-токен.
-
-При выходе из системы токен добавляется в список отозванных токенов.
+Для доступа к защищенным эндпоинтам используется JWT-токен. При выходе из системы токен добавляется в список отозванных токенов.
 
 ## Тестирование через Postman
 
@@ -220,20 +203,6 @@ http://127.0.0.1:8000/openapi.json
 python -m pytest
 ```
 
-Запуск тестов с анализом покрытия:
-
-```powershell
-python -m pytest --cov=app --cov-report=term-missing --cov-report=html
-```
-
-Открытие HTML-отчёта:
-
-```powershell
-Start-Process .\htmlcov\index.html
-```
-
-Результаты тестирования: Покрытие программного кода: 70%.
-
 Для интеграционного тестирования используется отдельная база данных PostgreSQL. Изменения тестовых данных откатываются после выполнения тестов.
 
 ## Этапы разработки
@@ -245,5 +214,4 @@ Start-Process .\htmlcov\index.html
 | № 3 | REST API, DTO, Swagger и Postman |
 | № 4 | Аутентификация и авторизация |
 | № 5 | Модульное и интеграционное тестирование |
-
-Все пять этапов разработки реализованы.
+Реализация веб-интерфейса
